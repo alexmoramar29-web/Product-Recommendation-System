@@ -1,0 +1,14 @@
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\bin\Debug\net10.0\BST.exe
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\bin\Debug\net10.0\BST.deps.json
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\bin\Debug\net10.0\BST.runtimeconfig.json
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\bin\Debug\net10.0\BST.dll
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\bin\Debug\net10.0\BST.pdb
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.AssemblyInfoInputs.cache
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.AssemblyInfo.cs
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.csproj.CoreCompileInputs.cache
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.dll
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\refint\BST.dll
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.pdb
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\BST.genruntimeconfig.cache
+C:\Users\alexi\OneDrive\Escritorio\Product Recommendation System\BST\obj\Debug\net10.0\ref\BST.dll
